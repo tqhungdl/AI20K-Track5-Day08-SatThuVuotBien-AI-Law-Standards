@@ -81,7 +81,12 @@
 
 ## Tuân thủ pháp luật về AI
 
-Điền ở Ngày 8.
+- **Thị trường và phạm vi:** CaseCo đang hoạt động tại Việt Nam và dự kiến mở dịch vụ tại Ba Lan. Luật AI Việt Nam 134/2025/QH15 áp dụng cho hoạt động AI tại Việt Nam; EU AI Act áp dụng cho hệ thống được đưa ra thị trường hoặc sử dụng tại EU, kể cả khi provider ở ngoài EU. Danh mục tham khảo hiện có 7 hệ thống AI.
+- **Số hệ thống rủi ro cao:** trong 7 hệ thống của danh mục, EU có 3 hệ thống rủi ro cao theo giả định của nhóm: A05 Phát hiện cuốc xe gian lận, A08 SafeScore và A10 DriverFast. Việt Nam có 0 hệ thống rủi ro cao trong danh mục này: các hoạt động tuyển dụng/quản lý lao động không nằm trong QĐ 33/2026; A01, A03 và A11 cũng không khớp với một mục trong danh mục. A05, A08 và A10 vì vậy khác nhau giữa hai khung. A06 được xếp minh bạch theo EU và trung bình tại Việt Nam, không tính là rủi ro cao.
+- **Phân loại và phê duyệt:** owner nghiệp vụ của từng hệ thống lập hồ sơ và đề xuất phân loại trước khi đưa vào dùng; Pháp chế rà căn cứ và phạm vi thị trường; Hội đồng Quản trị AI do COO chủ trì ký hồ sơ và phê duyệt đưa hệ thống rủi ro cao vào hoạt động. IT/Data Engineering chỉ là custodian kỹ thuật, không làm owner tuân thủ.
+- **Ba ưu tiên và hạn nội bộ:** (1) hoàn thiện quản trị rủi ro, dữ liệu, giám sát của con người, đánh giá sự phù hợp và đăng ký EU cho A05/A08/A10 trước **2/12/2027**; (2) lập hồ sơ phân loại và thông báo hệ thống trung bình A06 qua Cổng một cửa Việt Nam trước khi vận hành, mục tiêu **12/2026**; (3) công bố chatbot và rà nhãn video quảng cáo tổng hợp đối với thị trường EU theo Điều 50; các nghĩa vụ minh bạch đã áp dụng, mục tiêu hoàn tất khắc phục ngay trong **12/2026**. Hai mốc 12/2026 là hạn quản trị nội bộ, không phải thời hạn luật định.
+- **Khung quản lý:** dùng NIST AI RMF để tổ chức công việc theo Govern, Map, Measure, Manage; dùng ISO/IEC 42001 để duy trì hệ thống quản lý, vai trò, hồ sơ và cải tiến liên tục. ISO/IEC 23894 hỗ trợ quản lý rủi ro AI; ISO/IEC 42005 hỗ trợ đánh giá tác động. Các khung này hỗ trợ thực thi, không thay thế phân loại theo luật.
+- **Giả định cần Pháp chế xác nhận:** A05/A08/A10 được đối chiếu với các thẻ U06/U02/U01; kết luận EU rủi ro cao phụ thuộc việc tài xế thuộc phạm vi quan hệ làm việc tại Ba Lan. A01/A03 chỉ dùng tại Việt Nam theo giả định capstone. FaceCheck là xác minh 1:1, không phải nhận dạng sinh trắc từ xa; nghĩa vụ bảo vệ dữ liệu cá nhân vẫn áp dụng.
 
 > Thay dòng "Điền ở Ngày 8." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
 >
