@@ -37,8 +37,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @chesschillchill
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Xếp S1–S3 theo cả EU AI Act và Luật Trí tuệ nhân tạo Việt Nam trong `so-sanh.csv`; hoàn thành các dòng U07–U10 của ma trận và ghép vào `ma-tran.csv`; chuẩn bị `TEAM.md` và chạy `python3 -m labkit` để đối chiếu bản nộp chung.
+- Điều học được: Phạm vi áp dụng phải xét trước mức rủi ro. PayLater và Robotaxi là rủi ro cao ở Việt Nam vì thuộc danh mục QĐ 33/2026, nhưng EU AI Act không áp dụng vì chỉ dùng ở Việt Nam. Ngược lại, tuyển dụng như DriverFast là rủi ro cao ở EU mà không có trong danh mục của Việt Nam.
 
 ### @anhphongtrng
 
