@@ -1,8 +1,8 @@
 # TEAM · Track 5 · Day 08
 
-- **Tên nhóm**
-- **Lớp**
-- **Nhóm đọc chéo ma trận nghĩa vụ của chúng tôi**
+- **Tên nhóm** Sát thủ vượt biên
+- **Lớp** K5-L3
+- **Nhóm đọc chéo ma trận nghĩa vụ của chúng tôi** Không áp dụng (lab không yêu cầu)
 
 ## Thành viên
 
@@ -10,10 +10,10 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | Võ Sỹ Thái Sơn | 2A202603623 | Phần 1: xếp bậc EU cho E1–E6; làm U01, U03, U04, U05 và ghép ma trận cuối buổi. |
-| 2 | | | | |
-| 3 | | | | |
-| 4 | | | | |
+| 1 | SonVinUni | | | Chu trình 1: xếp bậc EU cho E1–E6 (`bac-eu.csv`). Ma trận: U01, U03, U04, U05; ghép và ghi `ma-tran.csv`, chạy `python3 -m labkit`, lấy `ket-qua/ma-tran-nghia-vu.md` |
+| 2 | chesschillchill | | | Chu trình 2: so sánh hai luật cho S1–S3 (`so-sanh.csv`). Ma trận: U07–U10. Chuẩn bị `TEAM.md`, chốt checklist nộp và đẩy bản chung |
+| 3 | anhphongtrng | | | Chu trình 3: xếp N1–N8 vào NIST AI RMF (`nist.csv`). Ma trận: U02, U06; viết tranh luận hai ca biên (`tranh-luan.md`) |
+| 4 | tqhungdl | | | Capstone: `danh-muc-ai.csv`, `xep-loai-rui-ro.csv`, mục Ngày 8 của `charter-v0.md`, chạy `python3 -m labkit --capstone`; tổng hợp ghi chép `lab-8.md` |
 
 ## Vai trong ba chu trình và Lab 8
 
@@ -21,16 +21,31 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · EU AI Act | | | |
-| Chu trình 2 · Luật AI Việt Nam | | | |
-| Chu trình 3 · NIST AI RMF | | | |
-| Lab 8 | | | |
+| Chu trình 1 · EU AI Act | SonVinUni | chesschillchill | anhphongtrng |
+| Chu trình 2 · Luật AI Việt Nam | chesschillchill | anhphongtrng | SonVinUni |
+| Chu trình 3 · NIST AI RMF | anhphongtrng | SonVinUni | chesschillchill |
+| Lab 8 | SonVinUni | chesschillchill | anhphongtrng |
 
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @SonVinUni
+
+- Việc đã làm:
+- Điều học được:
+
+### @chesschillchill
+
+- Việc đã làm:
+- Điều học được:
+
+### @anhphongtrng
+
+- Việc đã làm:
+- Điều học được:
+
+### @tqhungdl
 
 - Việc đã làm:
 - Điều học được:
