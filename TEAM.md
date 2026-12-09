@@ -10,7 +10,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | SonVinUni | | | Chu trình 1: xếp bậc EU cho E1–E6 (`bac-eu.csv`). Ma trận: U01, U03, U04, U05; ghép và ghi `ma-tran.csv`, chạy `python3 -m labkit`, lấy `ket-qua/ma-tran-nghia-vu.md` |
+| 1 | SonVinUni | Võ Sỹ Thái Sơn | 2A202603623 | Chu trình 1: xếp bậc EU cho E1–E6 (`bac-eu.csv`). Ma trận: U01, U03, U04, U05; ghép và ghi `ma-tran.csv`, chạy `python3 -m labkit`, lấy `ket-qua/ma-tran-nghia-vu.md` |
 | 2 | chesschillchill | | | Chu trình 2: so sánh hai luật cho S1–S3 (`so-sanh.csv`). Ma trận: U07–U10. Chuẩn bị `TEAM.md`, chốt checklist nộp và đẩy bản chung |
 | 3 | anhphongtrng | | | Chu trình 3: xếp N1–N8 vào NIST AI RMF (`nist.csv`). Ma trận: U02, U06; viết tranh luận hai ca biên (`tranh-luan.md`) |
 | 4 | tqhungdl | | | Capstone: `danh-muc-ai.csv`, `xep-loai-rui-ro.csv`, mục Ngày 8 của `charter-v0.md`, chạy `python3 -m labkit --capstone`; tổng hợp ghi chép `lab-8.md` |
@@ -32,13 +32,13 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @SonVinUni
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Xếp bậc và ghi căn cứ cho sáu tình huống EU; hoàn thành các dòng U01, U03, U04, U05 trong ma trận, rồi chạy script kiểm tra phần đã làm và đối chiếu ma trận chung sau khi nhóm ghép.
+- Điều học được: Cùng một hệ thống có thể được xếp khác nhau giữa EU và Việt Nam vì phạm vi áp dụng và cách xác định rủi ro khác nhau. Khi ghi nghĩa vụ, cần xác định CaseCo là nhà cung cấp, bên triển khai hay cả hai trước.
 
 ### @chesschillchill
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Xếp S1–S3 theo cả EU AI Act và Luật Trí tuệ nhân tạo Việt Nam trong `so-sanh.csv`; hoàn thành các dòng U07–U10 của ma trận và ghép vào `ma-tran.csv`; chuẩn bị `TEAM.md` và chạy `python3 -m labkit` để đối chiếu bản nộp chung.
+- Điều học được: Phạm vi áp dụng phải xét trước mức rủi ro. PayLater và Robotaxi là rủi ro cao ở Việt Nam vì thuộc danh mục QĐ 33/2026, nhưng EU AI Act không áp dụng vì chỉ dùng ở Việt Nam. Ngược lại, tuyển dụng như DriverFast là rủi ro cao ở EU mà không có trong danh mục của Việt Nam.
 
 ### @anhphongtrng
 
