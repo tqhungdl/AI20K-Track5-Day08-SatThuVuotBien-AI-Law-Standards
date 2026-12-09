@@ -12,7 +12,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 |---:|---|---|---|---|
 | 1 | SonVinUni | Võ Sỹ Thái Sơn | 2A202603623 | Chu trình 1: xếp bậc EU cho E1–E6 (`bac-eu.csv`). Ma trận: U01, U03, U04, U05; ghép và ghi `ma-tran.csv`, chạy `python3 -m labkit`, lấy `ket-qua/ma-tran-nghia-vu.md` |
 | 2 | chesschillchill |Nguyễn Tiến Đạt | 2A202603752| Chu trình 2: so sánh hai luật cho S1–S3 (`so-sanh.csv`). Ma trận: U07–U10. Chuẩn bị `TEAM.md`, chốt checklist nộp và đẩy bản chung |
-| 3 | anhphongtrng | | | Chu trình 3: xếp N1–N8 vào NIST AI RMF (`nist.csv`). Ma trận: U02, U06; viết tranh luận hai ca biên (`tranh-luan.md`) |
+| 3 | anhphongtrng | Trần Nguyễn Anh Phong | 2A202603629 | Chu trình 3: xếp N1–N8 vào NIST AI RMF (`nist.csv`). Ma trận: U02, U06; viết tranh luận hai ca biên (`tranh-luan.md`) |
 | 4 | tqhungdl | Trần Quang Hưng | 2A202603767 | Capstone: `danh-muc-ai.csv`, `xep-loai-rui-ro.csv`, mục Ngày 8 của `charter-v0.md`, chạy `python3 -m labkit --capstone`; tổng hợp ghi chép `lab-8.md` |
 
 ## Vai trong ba chu trình và Lab 8
@@ -42,8 +42,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @anhphongtrng
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Phân loại N1–N8 theo bốn chức năng của NIST AI RMF và chạy script kiểm tra. Điền hai dòng SafeScore (U02) và Phát hiện gian lận (U06) trong ma trận nghĩa vụ, rồi viết lập luận hai phía và câu hỏi cho Pháp chế cho từng ca.
+- Điều học được: Khi xếp rủi ro, cần xem điểm số được dùng để quyết định điều gì. Với U06, việc tự động khóa tài khoản và giữ tiền trước khi có người xem xét là căn cứ quan trọng để đánh giá tác động đến điều kiện làm việc của tài xế theo EU AI Act.
 
 ### @tqhungdl
 
