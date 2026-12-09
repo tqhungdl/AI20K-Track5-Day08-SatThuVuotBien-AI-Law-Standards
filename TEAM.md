@@ -13,7 +13,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 | 1 | SonVinUni | Võ Sỹ Thái Sơn | 2A202603623 | Chu trình 1: xếp bậc EU cho E1–E6 (`bac-eu.csv`). Ma trận: U01, U03, U04, U05; ghép và ghi `ma-tran.csv`, chạy `python3 -m labkit`, lấy `ket-qua/ma-tran-nghia-vu.md` |
 | 2 | chesschillchill | | | Chu trình 2: so sánh hai luật cho S1–S3 (`so-sanh.csv`). Ma trận: U07–U10. Chuẩn bị `TEAM.md`, chốt checklist nộp và đẩy bản chung |
 | 3 | anhphongtrng | | | Chu trình 3: xếp N1–N8 vào NIST AI RMF (`nist.csv`). Ma trận: U02, U06; viết tranh luận hai ca biên (`tranh-luan.md`) |
-| 4 | tqhungdl | | | Capstone: `danh-muc-ai.csv`, `xep-loai-rui-ro.csv`, mục Ngày 8 của `charter-v0.md`, chạy `python3 -m labkit --capstone`; tổng hợp ghi chép `lab-8.md` |
+| 4 | tqhungdl | Trần Quang Hưng | 2A202603767 | Capstone: `danh-muc-ai.csv`, `xep-loai-rui-ro.csv`, mục Ngày 8 của `charter-v0.md`, chạy `python3 -m labkit --capstone`; tổng hợp ghi chép `lab-8.md` |
 
 ## Vai trong ba chu trình và Lab 8
 
@@ -47,5 +47,5 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @tqhungdl
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Phụ trách capstone Ngày 8: hoàn thiện bảng xếp loại rủi ro và mục tuân thủ AI trong Charter; tổng hợp các kết luận từ ma trận vào `lab-8.md`, rồi rà lại những giả định cần Pháp chế xác nhận.
+- Điều học được: EU AI Act có thể xếp hoạt động tuyển dụng hoặc quản lý tài xế vào rủi ro cao, trong khi danh mục rủi ro cao của Việt Nam tập trung vào các lĩnh vực được liệt kê. Với trường hợp phụ thuộc quan hệ lao động hoặc cách dùng thực tế, cần ghi rõ giả định và chuyển câu hỏi cho Pháp chế thay vì khẳng định tuyệt đối.
