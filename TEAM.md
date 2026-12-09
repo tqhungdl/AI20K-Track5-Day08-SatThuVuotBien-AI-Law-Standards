@@ -10,8 +10,10 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
+| 1 | | Võ Sỹ Thái Sơn | 2A202603623 | Phần 1: xếp bậc EU cho E1–E6; làm U01, U03, U04, U05 và ghép ma trận cuối buổi. |
 | 2 | | | | |
+| 3 | | | | |
+| 4 | | | | |
 
 ## Vai trong ba chu trình và Lab 8
 
